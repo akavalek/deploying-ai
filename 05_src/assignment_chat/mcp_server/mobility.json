@@ -1,0 +1,111 @@
+[
+  {
+    "match_id": "match3",
+    "area": "Exhibition Place",
+    "closures": [
+      "Lake Shore Blvd W closed between Strachan Ave and Bathurst St",
+      "Princes' Blvd restricted to accredited vehicles only",
+      "Ontario Dr closed southbound from Manitoba Dr"
+    ],
+    "transit_changes": [
+      "504 King streetcar diverted via Fleet St",
+      "29 Dufferin buses increased to 3-minute frequency",
+      "GO Exhibition Station running 10-minute service pre- and post-match"
+    ],
+    "pedestrian_zones": [
+      "Pedestrian-only zone from Exhibition GO to Gate 3",
+      "Security screening zone around BMO Field perimeter"
+    ],
+    "notes": "High pedestrian volume expected for Canada’s home opener. Expect delays on Lake Shore and Dufferin."
+  },
+  {
+    "match_id": "match21",
+    "area": "Fort York / Bathurst",
+    "closures": [
+      "Fort York Blvd reduced to one lane each direction",
+      "Bathurst St northbound closed at Lake Shore Blvd",
+      "Fleet St eastbound closed at Fort York Blvd"
+    ],
+    "transit_changes": [
+      "511 Bathurst streetcar replaced with buses south of Queen St",
+      "509 Harbourfront increased to 5-minute frequency"
+    ],
+    "pedestrian_zones": [
+      "Fan Festival walking corridor between Fort York and The Bentway",
+      "Bathurst Bridge pedestrian priority zone"
+    ],
+    "notes": "Fan Festival overlap expected. Heavy foot traffic between Fort York and Exhibition Place."
+  },
+  {
+    "match_id": "match33",
+    "area": "Exhibition Place / Liberty Village",
+    "closures": [
+      "Atlantic Ave closed at Liberty St",
+      "Eastbound Lake Shore Blvd W closed at Jameson Ave",
+      "Dufferin Gate restricted to accredited vehicles"
+    ],
+    "transit_changes": [
+      "504 King short-turns at Dufferin Loop",
+      "63 Ossington increased service to Liberty Village"
+    ],
+    "pedestrian_zones": [
+      "Liberty Village to Exhibition Place walking corridor",
+      "Pedestrian-only zone on Manitoba Dr"
+    ],
+    "notes": "High-profile match (Germany). Expect significant congestion in Liberty Village."
+  },
+  {
+    "match_id": "match46",
+    "area": "Exhibition Place / Strachan",
+    "closures": [
+      "Strachan Ave closed between King St W and Lake Shore Blvd",
+      "Lake Shore Blvd W eastbound reduced to one lane"
+    ],
+    "transit_changes": [
+      "504 King diverted via Shaw St",
+      "GO Transit adds extra westbound trains post-match"
+    ],
+    "pedestrian_zones": [
+      "Strachan pedestrian corridor to Princes' Gates",
+      "Security perimeter expanded for evening kickoff"
+    ],
+    "notes": "Evening match. Expect heavy outbound traffic between 9–10 PM."
+  },
+  {
+    "match_id": "match62",
+    "area": "Exhibition Place / Ontario Place",
+    "closures": [
+      "Lake Shore Blvd W fully closed between Strachan Ave and Parkside Dr",
+      "Remembrance Dr closed at Ontario Place entrance"
+    ],
+    "transit_changes": [
+      "509 Harbourfront extended to Ontario Place loop",
+      "29 Dufferin express shuttle to Dufferin Station"
+    ],
+    "pedestrian_zones": [
+      "Ontario Place to Exhibition Place walking corridor",
+      "Pedestrian-only zone around Princes' Gates"
+    ],
+    "notes": "Full Lake Shore closure due to expected high attendance and weekend traffic."
+  },
+  {
+    "match_id": "match83",
+    "area": "Exhibition Place / Fort York / Downtown",
+    "closures": [
+      "Lake Shore Blvd W closed from Strachan Ave to Spadina Ave",
+      "Bathurst St closed south of Front St",
+      "Fleet St closed eastbound at Fort York Blvd"
+    ],
+    "transit_changes": [
+      "509 and 510 streetcars rerouted via Queens Quay",
+      "GO Transit running 5-minute service pre- and post-match",
+      "TTC shuttle buses operating between Union Station and Exhibition Place"
+    ],
+    "pedestrian_zones": [
+      "Mass pedestrian corridor from Union Station to Exhibition Place",
+      "Fort York Fan Festival walking zone",
+      "Expanded security perimeter for knockout match"
+    ],
+    "notes": "Round of 32 match. Largest expected crowd. Full integrated mobility operations active."
+  }
+]
