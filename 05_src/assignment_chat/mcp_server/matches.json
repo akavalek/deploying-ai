@@ -1,0 +1,56 @@
+[
+  {
+    "id": "match3",
+    "date": "2026-06-12",
+    "time": "15:00",
+    "stage": "Group Stage",
+    "teams": ["Canada", "Bosnia and Herzegovina"],
+    "venue": "BMO Field",
+    "notes": "Canada's home opener"
+  },
+  {
+    "id": "match21",
+    "date": "2026-06-17",
+    "time": "19:00",
+    "stage": "Group Stage",
+    "teams": ["Ghana", "Panama"],
+    "venue": "BMO Field",
+    "notes": "Evening kickoff"
+  },
+  {
+    "id": "match33",
+    "date": "2026-06-20",
+    "time": "16:00",
+    "stage": "Group Stage",
+    "teams": ["Germany", "Côte d’Ivoire"],
+    "venue": "BMO Field",
+    "notes": "High‑profile teams"
+  },
+  {
+    "id": "match46",
+    "date": "2026-06-23",
+    "time": "19:00",
+    "stage": "Group Stage",
+    "teams": ["Panama", "Croatia"],
+    "venue": "BMO Field",
+    "notes": "Final group match"
+  },
+  {
+    "id": "match62",
+    "date": "2026-06-26",
+    "time": "15:00",
+    "stage": "Group Stage",
+    "teams": ["Senegal", "Iraq"],
+    "venue": "BMO Field",
+    "notes": "Final group match"
+  },
+  {
+    "id": "match83",
+    "date": "2026-07-02",
+    "time": "19:00",
+    "stage": "Round of 32",
+    "teams": ["Group K Runner‑Up", "Group L Runner‑Up"],
+    "venue": "BMO Field",
+    "notes": "Potential outcomes include Portugal/Columbia vs England/Croatia"
+  }
+]
